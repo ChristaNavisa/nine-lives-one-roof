@@ -1,6 +1,10 @@
 # Nine Lives, One Roof
 
-![make.fun](https://make.fun/badge)
+![make.fun](https://make.fun/badge/best-card-game-20261218-0000.svg)
+![rank](https://make.fun/badge/best-card-game-20261218-0000/ChristaNavisa/nine-lives-one-roof/rank.svg)
+![reward](https://make.fun/badge/best-card-game-20261218-0000/ChristaNavisa/nine-lives-one-roof/reward.svg)
+
+Entry for [Make the best card game on make.fun](https://make.fun/bounty/best-card-game-20261218-0000).
 
 **Every card is a cat that will only sit where it wants** — warm chimneys, high
 ledges, one moonbeam. Meet both of its demands for a bonus; meet none and it
